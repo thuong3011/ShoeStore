@@ -43,8 +43,3 @@ Dự án được tổ chức theo mô hình phân lớp để đảm bảo tín
 
 ---
 
-## 💻 Hướng Dẫn Cài Đặt
-
-1. **Clone dự án:**
-   ```bash
-   git clone [https://github.com/thuong3011/ShoeStore.git](https://github.com/thuong3011/ShoeStore.git)
